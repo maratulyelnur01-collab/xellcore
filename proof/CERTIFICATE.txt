@@ -1,0 +1,32 @@
+СВИДЕТЕЛЬСТВО ОБ АВТОРСТВЕ (самостоятельное, это не патент)
+
+Проект:  XellCore — расширение для браузера Chrome, версия 0.2.0
+Автор:   Xell
+Составлено (UTC): 2026-12-14 12:30:15
+
+Автор придумал проект, поставил задачу и выпускает его. Программный код
+написан с помощью ИИ-ассистента Claude (Anthropic) по требованиям автора.
+
+Файл certificate.tsr — подписанная отметка времени службы DigiCert (RFC 3161).
+Она подтверждает, что этот документ, а значит и файлы с отпечатками ниже,
+существовали в таком виде на момент отметки. Государственную регистрацию
+авторского права и патент она не заменяет.
+
+Отпечатки SHA-256:
+b563a25a33ba52ab7399cb6c45af4c7723660dfe303cb6ed99bb65829c5875cb  XellCore/background.js
+660b6fe9a857be7e912e588d61a8368ef69da38d31901c20b188c3ef3de3f421  XellCore/config.js
+d065340b6cd122884c965d17748102a1457a92469d49f0cd76e2027a46191417  XellCore/content.js
+942d2a55e7167bb84fd61caba221b54b36fb6d4d1b3348d0da8658cb2134cc56  XellCore/filters.js
+7a13fad16601ff4a41f2c8c5794acce57e6f24981b633653eb336343de228ce9  XellCore/manifest.json
+aa0fc5cf5fbc27dc9d3d06aa16078847ebd9fa627ce6b33ad2183214720d86d8  XellCore/popup.html
+ca493dc34f015351cc82de4a802a2ee820995d855bb51e18a8af4d3e3016a941  XellCore/popup.js
+608e1622ab1f8983af89d5e3191c31310e290656df0e56c016065d3217ecd50e  XellCore/search.html
+b0e150075698e4dc4306af8519fc67fb6303199da4f1ed41fa815780ed81c85a  XellCore/search.js
+167b3306fe1fd52c3e34f1e3f7b2060d8d158defefa4cff2251e2160ab5c5d73  XellCore/updater.js
+dc867a4067ec649792a08576c429394b8d4a6c2e8c46c6202a84a98b88ff6020  XellCore/youtube.js
+db511f9b4a5c44a7cf1b45979dcb5f46feb4ca8705c9849ee9d749ab7fde64f0  XellCore/icons/128.png
+006431cad561d475f34b77abce001965784613941334d625e2f4bc031901fbe7  XellCore/icons/16.png
+032e4447f1f6d82d81ddb7ab9c7b572dbb5995e6eb7dd322ce1194a2813e44df  XellCore/icons/48.png
+0e247a3b0f921b6aa7e7ea0ea94ea31f3e26090ee39e7ebcfa391a141123d415  XellCore/rules/ads.json
+a61bb0719f42bfbeaa424a264025bfc9a8ff8a0bb57831f49606e75f7af39c9d  XellCore/_metadata/generated_indexed_rulesets/_ruleset1
+dcfe384eea8b1060f2dafe4830a50d23d3a70bb7c08ed1c6e93a6353041f1d25  XellCore.zip

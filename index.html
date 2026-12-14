@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XellCore — хаб дополнений</title>
+  <meta name="description" content="XellCore: поиск по фрагменту экрана, перевод текста и блокировка рекламы для Chrome.">
+  <link rel="icon" href="icon.png">
+  <style>
+    :root { --bg: #0e0b1c; --card: #17132a; --line: #2f2852; --text: #f4f1ff; --muted: #b7aee0; --accent: #7c3aed; --accent2: #a78bfa; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font: 16px/1.6 system-ui, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; flex-wrap: wrap; gap: 10px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; }
+    .logo img { width: 32px; height: 32px; }
+    .logo span span { color: var(--accent2); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 18px; }
+    nav a:hover { color: var(--text); }
+    .hero { text-align: center; padding: 64px 0 56px; }
+    h1 { font-size: clamp(32px, 6vw, 56px); line-height: 1.1; margin-bottom: 16px; }
+    h1 em { font-style: normal; color: var(--accent2); }
+    h2 { font-size: 26px; margin-bottom: 18px; }
+    .lead { color: var(--muted); max-width: 560px; margin: 0 auto 28px; }
+    .download { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; padding: 14px 28px; border-radius: 12px; }
+    .download:hover { background: #8b5cf6; }
+    .meta { color: var(--muted); font-size: 14px; margin-top: 12px; }
+    section { padding: 32px 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+    .card h3 { font-size: 17px; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .card.soon { border-style: dashed; }
+    ol { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    code { background: #2b2450; border-radius: 6px; padding: 2px 6px; font-size: 14px; }
+    .card a { color: var(--accent2); }
+    footer { color: var(--muted); font-size: 13px; padding: 36px 0; border-top: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"><img src="icon.png" alt=""><span>Xell<span>Core</span></span></div>
+      <nav><a href="#addons">Дополнения</a><a href="#install">Установка</a><a href="#updates">Что нового</a></nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <h1>Ищи, переводи,<br><em>без рекламы</em></h1>
+        <p class="lead">XellCore — расширение для Chrome: поиск по обрезке экрана, перевод выделенного текста и блокировка рекламы.</p>
+        <a class="download" href="XellCore.zip" download>Скачать XellCore</a>
+        <p class="meta">Версия <span class="version">—</span> · бесплатно · Chrome 116+</p>
+      </div>
+
+      <section id="addons">
+        <h2>Хаб дополнений</h2>
+        <div class="grid">
+          <div class="card"><h3>✂ Поиск по фрагменту</h3><p>Выделите область — поиск в Google Lens, Яндексе или Bing запустится сам. Alt+Shift+S.</p></div>
+          <div class="card"><h3>📷 Скриншот области</h3><p>Обрезали — картинка уже в буфере обмена. Alt+Shift+X. Не мешает Win+Shift+S.</p></div>
+          <div class="card"><h3>🌐 Перевод</h3><p>Выделите текст — перевод появится рядом. Alt+Shift+T.</p></div>
+          <div class="card"><h3>🛡 Адблок</h3><p>Списки EasyList, RuAdList, EasyPrivacy и Peter Lowe обновляются сами. Пропуск рекламы на YouTube.</p></div>
+          <div class="card soon"><h3>Текст с картинки</h3><p>Скоро: распознавание текста на выделенной области.</p></div>
+        </div>
+      </section>
+
+      <section id="install">
+        <h2>Как установить</h2>
+        <ol>
+          <li>Скачайте <code>XellCore.zip</code> и распакуйте в папку, которую не будете удалять.</li>
+          <li>Откройте в Chrome адрес <code>chrome://extensions</code>.</li>
+          <li>Включите «Режим разработчика» справа вверху.</li>
+          <li>Нажмите «Загрузить распакованное расширение» и выберите папку <code>XellCore</code>.</li>
+        </ol>
+        <p class="meta">Обновление: замените файлы в той же папке новыми и нажмите ⟳ на карточке расширения. Фильтры рекламы обновляются без этого.</p>
+      </section>
+
+      <section id="updates">
+        <h2>Что нового</h2>
+        <div class="card"><h3>Версия <span class="version">—</span></h3><p id="notes"></p></div>
+      </section>
+
+      <section id="author">
+        <h2>Авторство</h2>
+        <div class="card"><h3>Автор: Xell</h3><p><a href="proof/CERTIFICATE.txt">Свидетельство об авторстве</a> · <a href="proof/certificate.tsr" download>отметка времени DigiCert</a></p></div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Xell.
+      Для перевода выделенный текст отправляется в Google Переводчик, для поиска фрагмент — в выбранный вами поисковик. Своих серверов для сбора данных у XellCore нет.
+    </footer>
+  </div>
+
+  <script>
+    // Страница сама подхватывает новую версию, без перезагрузки.
+    async function loadVersion() {
+      try {
+        const info = await (await fetch("version.json", { cache: "no-cache" })).json();
+        document.querySelectorAll(".version").forEach((n) => (n.textContent = info.version));
+        document.getElementById("notes").textContent = info.notes;
+      } catch {}
+    }
+    loadVersion();
+    setInterval(loadVersion, 60000);
+  </script>
+</body>
+</html>
